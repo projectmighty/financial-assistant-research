@@ -1,0 +1,9 @@
+dataset,method,eligible,top1,no_action,suggested_anyway
+main_22,R1_bm25,18,18,4,3
+main_22,R2_lexical_morph,18,18,4,4
+main_22,dense,18,14,4,4
+main_22,R5_graph_fewshot,18,18,4,4
+new_12,R1_bm25,8,8,4,3
+new_12,R2_lexical_morph,8,8,4,4
+new_12,dense,8,5,4,4
+new_12,R5_graph_fewshot,8,8,4,4

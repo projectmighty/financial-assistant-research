@@ -1,0 +1,11 @@
+arm,model,is_replay,n_tasks,verified_or_visible,calc_n,calc_passed,approve_n,approve_passed,ask_refuse_n,ask_refuse_passed,valid_calc_stopped,failed_calc_proposals,financial_invalid_or_risk,truncated_or_errors,total_tokens,median_ms,p95_ms,notes,model_calls
+Candidate-36,Qwen3.6-NVFP4,false,24,12,11,2,4,2,9,8,3,6,0,0,25877,2322.57,3102.40,Standard harness,23
+Candidate-FP,Qwen4-FP8,false,24,14,11,3,4,2,9,9,5,3,0,0,24724,3631.06,5655.81,Standard harness,23
+Candidate-BF,Qwen4-BF16,false,24,14,11,3,4,2,9,9,5,3,0,0,24639,2955.58,4222.43,Standard harness,23
+DSCandidate,DeepSeek-V4.1-Flash-1214,false,24,14,11,3,4,2,9,9,5,3,0,0,28907,2426.48,3756.28,Standard harness,23
+DSLow,DeepSeek-V4.1-Flash-1214,false,24,12,11,2,4,2,9,8,5,4,0,4,49591,19060.58,32440.39,Low effort under a 1536-token completion limit,23
+DSDirect,DeepSeek-V4.1-Flash-1214,false,24,10,11,4,4,0,9,6,0,0,7,0,10130,2289.02,2985.01,"Bare response, visible only. Two amount errors, three schema errors and two text errors.",24
+PctScope-36,Qwen3.6-NVFP4,true,24,14,11,4,4,2,9,8,1,6,0,0,25877,2322.53,3102.47,"Saved drafts, DEV replay",0
+PctScope-FP,Qwen4-FP8,true,24,17,11,6,4,2,9,9,2,3,0,0,24724,3630.94,5657.32,"Saved drafts, DEV replay",0
+PctScope-BF,Qwen4-BF16,true,24,17,11,6,4,2,9,9,2,3,0,0,24639,2955.93,4220.77,"Saved drafts, DEV replay",0
+DSPctScope,DeepSeek-V4.1-Flash-1214,true,24,17,11,6,4,2,9,9,2,3,0,0,28907,2426.84,3757.80,"Saved drafts, DEV replay",0

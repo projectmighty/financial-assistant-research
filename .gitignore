@@ -1,0 +1,20 @@
+# Secrets & environment
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python & temporary logs
+__pycache__/
+*.pyc
+*.log
+*.tmp

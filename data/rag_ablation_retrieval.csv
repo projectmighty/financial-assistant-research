@@ -1,0 +1,26 @@
+dataset,arm,rag_enabled,n_tasks,passed,calc_passed,approve_passed,unnecessary_stops,err_money_proof,llm_calls,avg_tokens,p50_ms,p95_ms,notes
+main_22,A,false,22,10,5,2,11,0,22,506.73,1527.65,1928.83,
+main_22,Aon,true,22,10,5,2,11,0,22,889.82,1558.28,2123.80,
+main_22,Bfilled,false,22,17,5,8,5,0,22,301.73,1008.56,1327.93,Transport-completed comparator
+main_22,Bon,true,22,17,5,8,5,0,22,692.55,1087.69,1626.65,
+main_22,F,true,22,3,0,0,18,0,22,1144.55,4675.67,5738.53,
+main_22,F2,true,22,18,7,7,4,0,23,1479.23,4164.01,8380.42,23 calls on 22 tasks
+main_22,F2off,false,22,19,7,8,3,0,22,984.41,2685.94,3767.86,
+main_22,Fguide,true,22,20,7,9,2,0,25,1470.86,3421.38,12337.26,Conditional second call enabled
+main_22,FguideOff,false,22,13,4,5,9,0,22,877.59,3296.83,5583.88,
+main_22,Fsafe,true,22,20,7,9,2,0,25,1470.86,3421.46,12337.52,Guide replay with source check
+main_22,FsafeOff,false,22,13,4,5,9,0,22,877.59,3298.2,5583.88,Guide-off replay with source check
+new_12,A,false,12,7,4,1,3,0,12,521.58,1346.15,2623.16,
+new_12,Aon,true,12,8,4,1,3,0,12,847.00,1608.34,2633.52,
+new_12,F,true,12,1,0,0,8,0,12,1054.50,4618.64,6077.45,
+new_12,Fguide,true,12,10,4,3,1,1,14,1534.00,3171.42,15522.43,Conditional second call enabled
+new_12,FguideOff,false,12,7,2,2,4,0,12,845.33,3436.16,4709.91,
+new_12,Foff,false,12,2,0,0,7,0,12,925.25,5376.35,11687.65,
+new_12,Fsafe,true,12,10,4,3,1,0,14,1534,3171.43,15522.44,Guide replay with source check
+new_12,FsafeOff,false,12,7,2,2,4,0,12,845.33,3436.66,4709.91,Guide-off replay with source check
+final_16,Compact,false,16,10,4,3,5,0,16,527.19,1522.14,2954.16,Different compact prompt
+final_16,V6,true,16,13,6,4,2,1,16,1196.19,2715.46,4947.23,Policy ceiling used as transaction rate
+final_16,V6off,false,16,9,3,2,7,0,16,925.19,3541.20,29369.19,
+final_15_blind,Compact,false,15,10,4,3,4,0,15,514.40,1516.90,2568.80,Blind 15 compact baseline
+final_15_blind,V6,true,15,13,6,4,1,1,15,1166.13,2714.77,4918.02,Blind 15 subset with RAG (P=1 persists)
+final_15_blind,V6off,false,15,9,3,2,6,0,15,908.93,3521.48,29369.19,Blind 15 subset without RAG

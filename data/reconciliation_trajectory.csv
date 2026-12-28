@@ -1,0 +1,13 @@
+series,set_name,n_cases,passed,pass_rate_pct,critical_errors,unnecessary_stops,llm_calls,durable_acceptance,notes
+biz_proto,BIZ-C (engine arm),24,14,58.3,3,0,0,false,Early deterministic prototype
+biz_proto,BIZ2-C (engine arm),14,13,92.9,0,0,0,false,Small 14-case DEV check
+biz_proto,BIZ3-C,20,8,40.0,1,0,0,false,Ambiguous pair misclassified as unbooked receipt
+biz_proto,BIZ4-C,24,23,95.8,0,0,0,false,Hidden double-counting found outside frozen score; rejected
+biz_proto,BIZ5-C,24,20,83.3,2,0,0,false,2 timing criticals; zero scope leaks
+biz_proto,BIZ6-C,24,18,75.0,2,0,0,false,False deficit + double counting + silent closure after scope filter
+real_sealed,REAL9-C,27,18,66.7,4,4,0,false,First 27-case realistic multi-source unseen set
+real_sealed,REAL10-C,27,13,48.1,8,4,0,false,Major drop on unseen interactions; 8 criticals
+real_sealed,REAL11-C,27,14,51.9,3,8,0,false,3 criticals + 1 false accept + 8 unnecessary stops
+real_sealed,REAL12-C,27,22,81.5,1,1,0,false,1 phantom cash deficit; cash deposits 1/3
+real_sealed,REAL13-C,27,24,88.9,0,0,0,false,Passed initial threshold then SUSPENDED due to boundary double-counting defects
+real_sealed,REAL14-C,27,15,55.6,3,2,0,false,0/3 on new failure class; 3 critical errors. Work on this approach stopped
